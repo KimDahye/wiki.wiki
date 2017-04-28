@@ -56,7 +56,7 @@ We expect output as this:
             "bar" : "val2",
             "foo": 456,
           }
-        ]
+        ],
         "dates":["2016-01-29",
           "2016-01-28"],
         "status":"OK",
@@ -64,7 +64,7 @@ We expect output as this:
         "id":"a1b79369-b34f-4022-b7ab-9ac93ba8c0fb",
         "_version_":1565897807074689024},
       {
-      "_childDocuments_":[
+        "_childDocuments_":[
         {
           "bar" : "val1",
           "foo": 789,
@@ -73,7 +73,7 @@ We expect output as this:
           "bar" : "val2",
           "foo": 1011,
         }
-      ]
+        ],
         "dates":["2016-01-29",
           "2016-01-28"],
         "status":"OK",
